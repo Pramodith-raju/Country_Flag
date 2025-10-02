@@ -1,0 +1,11 @@
+.flags{
+    height:250px;
+    width: 300px;
+    object-fit: fill;
+}
+.loading-message{
+    background-color: red;
+    border-radius: 5px;
+    padding: 6px;
+    margin: 3px;
+}
